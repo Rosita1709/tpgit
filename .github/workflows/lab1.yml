@@ -1,0 +1,26 @@
+name: CI Lab1
+
+on:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Etape 1
+        run: echo "Etape 1_initialisation"
+
+      - name: Etape 2
+        run: echo "Etape 2_Recuperation du code"
+
+      - name: Etape 3
+        run: echo "Etape 3_Build"
+
+      - name: Etape 4
+        run: echo "Etape 4_test"
+
+      - name: Etape 5
+        run: echo "Etape 5_packaging"
+
+      - name: Etape 6
+        run: echo "Etape 6_Fin du pipeline"
